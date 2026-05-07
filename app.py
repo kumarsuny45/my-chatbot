@@ -1,4 +1,4 @@
-!pip install gradio sentence-transformers faiss-cpu --quiet
+
 
 import re
 import gradio as gr
